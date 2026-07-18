@@ -51,12 +51,6 @@ Operations projects include an additional layer: AI output vs. human-verified ou
 | 10 | Cash / Nostro Reconciliation | Manual → Python | Building |
 | 11 | Daily Report Generation | Manual → Python | Building |
 
-### Infrastructure
-
-| # | Project | Stack | Status |
-|---|---|---|---|
-| 12 | Portfolio Website | v0 → GitHub Pages | Building |
-
 ---
 
 ## Background
