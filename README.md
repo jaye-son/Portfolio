@@ -29,7 +29,7 @@ Every step is on GitHub. Every recording is on the portfolio site.
 
 ## Projects
 
-### Finance
+### IB Automation PJT
 
 | # | Project | Stack | Status |
 |---|---|---|---|
@@ -38,7 +38,7 @@ Every step is on GitHub. Every recording is on the portfolio site.
 | 3 | Financial Tracker | Excel → VBA | Building |
 | 4 | Meeting Brief | Manual → Python | Building |
 
-### Operations
+### Operations Automation PJT
 
 | # | Project | Stack | Status |
 |---|---|---|---|
