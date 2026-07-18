@@ -24,7 +24,6 @@ Each project follows the same four steps:
 ```
 
 Every step is on GitHub. Every recording is on the portfolio site.
-Operations projects include an additional layer: AI output vs. human-verified output, side by side.
 
 ---
 
