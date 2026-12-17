@@ -16,6 +16,12 @@ I build financial automation for investment banking work.
 * Principle: every number checked against its source
 * Goal: data work without hallucination
 
+## Projects
+
+| Project | Stack | Status |
+|---|---|---|
+| Excel DCF | Excel · VBA | In Progress |
+
 ## Background
 
 **Lightwood Partners**
