@@ -1,69 +1,49 @@
-# Jaye Son (손지은)
+# Jieun Jaye Son
 
-**I automate financial data with 0% hallucination.**
+**Your Own Financial Agent**
 
-📍 Seoul · [LinkedIn](https://www.linkedin.com/in/jaye-son) · [Email](mailto:jayeson.work@gmail.com)
+> Automate Financial Data without Hallucination.
 
----
+Seoul | M&A · ECM · DCM
 
-Repetitive financial workflows — data pulls, model updates, reconciliation, reporting — no one knows how the code is running if it's automated by AI. I worked on automating work, with 0% hallucination *using python* from 2020.
+[Website](https://jaye-son.com) | [LinkedIn](https://www.linkedin.com/in/jaye-son) | [Email](mailto:jayeson.work@gmail.com)
 
-With experience in IB, I now automate financial data.
+## About
 
----
+I build financial automation for investment banking work.
 
-## How every project is built
-
-Each project follows the same four steps:
-
-```
-1. Dummy Data    →    realistic sample data built from scratch
-2. Manual        →    doing the work by hand in Excel (recorded)
-3. Automation    →    replicating it in VBA or Python (recorded)
-4. Module        →    packaged, reusable, deployable on the website
-```
-
-Every step is on GitHub. Every recording is on the portfolio site.
-
----
+* Focus: M&A, ECM, DCM
+* Principle: every number checked against its source
+* Goal: data work without hallucination
 
 ## Projects
 
-### IB Automation PJT
+### IB Automation
 
-| # | Project | Stack | Status |
-|---|---|---|---|
-| 1 | DCF Valuation | Excel → VBA | Building |
-| 2 | Market Analysis | Excel → Python/Colab | Building |
-| 3 | Financial Tracker | Excel → VBA | Building |
-| 4 | Meeting Brief | Manual → Python | Building |
-
-### Operations Automation PJT
-
-| # | Project | Stack | Status |
-|---|---|---|---|
-| 5 | Trade Reconciliation | Manual → Python | Building |
-| 6 | Trade Confirmation Matching | Manual → Python | Building |
-| 7 | Position Reconciliation | Manual → Python | Building |
-| 8 | Corporate Actions Processing | Manual → Python | Building |
-| 9 | P&L Attribution | Manual → Python | Building |
-| 10 | Cash / Nostro Reconciliation | Manual → Python | Building |
-| 11 | Daily Report Generation | Manual → Python | Building |
-
----
+| Project | Stack | Status |
+|---|---|---|
+| DCF Valuation | Excel · VBA | Building |
+| Market Analysis | Excel · Python | Building |
+| Financial Tracker | Excel · VBA | Building |
+| Meeting Brief | Python | Building |
 
 ## Background
 
-**Lightwood Partners** (Boutique IB) — M&A pitchbooks, equity research, company profiling automation via web scraping + Excel VBA
+**Lightwood Partners**
+M&A pitchbooks · Equity research · Company profiling automation
 
-**KIER** (Government Research) — NLP pipeline on 500+ papers; 0% hallucination rate vs. LLM baseline on academic trend analysis
+**FCB Financial Academic Association**
+Project Cement · Sample CIM for the Sampyo Cement acquisition
 
-**Personal investing since 2021** — daily tracking of VIX, FX, rates, ETF NAV discounts, DCF
-
----
+**KIER**
+NLP pipeline · 500+ papers
 
 ## Stack
 
-```
-Excel VBA  ·  Python  ·  pandas  ·  SQLite  ·  Colab  ·  yfinance  ·  FRED API
-```
+`Excel VBA` `Python` `pandas` `SQLite` `Colab` `yfinance` `FRED API`
+
+## Contact
+
+Open to Work | Investment Banking Roles
+
+Looking to support M&A, ECM, DCM.
