@@ -16,17 +16,6 @@ I build financial automation for investment banking work.
 * Principle: every number checked against its source
 * Goal: data work without hallucination
 
-## Projects
-
-### IB Automation
-
-| Project | Stack | Status |
-|---|---|---|
-| DCF Valuation | Excel · VBA | Building |
-| Market Analysis | Excel · Python | Building |
-| Financial Tracker | Excel · VBA | Building |
-| Meeting Brief | Python | Building |
-
 ## Background
 
 **Lightwood Partners**
